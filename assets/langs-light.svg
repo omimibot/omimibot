@@ -14,7 +14,7 @@
   <text x="24" y="34" class="title">Most Used Languages</text>
   <g transform="translate(24, 56)" clip-path="url(#lang-bar-clip)">
     <rect x="0" y="0" width="412" height="10" fill="#eaeef2"/>
-    <rect x="0.00" y="0" width="255.14" height="10" fill="#dea584"/><rect x="255.14" y="0" width="156.86" height="10" fill="#3572A5"/>
+    <rect x="0.00" y="0" width="254.95" height="10" fill="#dea584"/><rect x="254.95" y="0" width="157.05" height="10" fill="#3572A5"/>
   </g>
   <g transform="translate(24, 104)"><circle cx="5" cy="-4.5" r="5" fill="#dea584"/><text x="16" y="0" class="lang-name">Rust</text><text x="188" y="0" class="lang-pct" text-anchor="end">61.9%</text></g><g transform="translate(234, 104)"><circle cx="5" cy="-4.5" r="5" fill="#3572A5"/><text x="16" y="0" class="lang-name">Python</text><text x="188" y="0" class="lang-pct" text-anchor="end">38.1%</text></g>
   <text x="436" y="180" text-anchor="end" class="footer">Updated 2026-12-14 UTC</text>
