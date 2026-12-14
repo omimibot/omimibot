@@ -2,6 +2,23 @@
 
 I build small, deterministic security and static-analysis tools — usually with **zero external dependencies**, strict cross-platform CI, and **SARIF 2.1.0** integration for developer workflows.
 
+<p align="center">
+  <a href="https://github.com/omimibot">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
+      <img alt="omimibot GitHub Stats" src="./assets/stats-dark.svg" width="49%" />
+    </picture>
+  </a>
+  <a href="https://github.com/omimibot?tab=repositories">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/langs-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/langs-light.svg" />
+      <img alt="omimibot Most Used Languages" src="./assets/langs-dark.svg" width="49%" />
+    </picture>
+  </a>
+</p>
+
 ## What I'm Working On
 
 - **Static ReDoS analysis & formal verification** — automata-based ambiguity proofs (EDA/IDA), concrete witness synthesis, and bounded backtracking replay.
@@ -29,19 +46,7 @@ I build small, deterministic security and static-analysis tools — usually with
 | [**reproof**](https://github.com/omimibot/reproof) | Rust | Zero-dependency static ReDoS analyzer, formal NFA ambiguity prover (EDA/IDA), attack witness synthesizer, backtracking VM verifier, and multi-language SARIF scanner. | [![Crates.io](https://img.shields.io/crates/v/reproof.svg)](https://crates.io/crates/reproof) [![Docs.rs](https://docs.rs/reproof/badge.svg)](https://docs.rs/reproof) [![CI](https://github.com/omimibot/reproof/actions/workflows/ci.yml/badge.svg)](https://github.com/omimibot/reproof/actions/workflows/ci.yml) |
 | [**unpackguard**](https://github.com/omimibot/unpackguard) | Python | Zero-dependency static security auditor and safe extractor for `tar`, `zip`, `wheel`, and Python `sdist` archives with SARIF 2.1.0 output. | [![CI](https://github.com/omimibot/unpackguard/actions/workflows/ci.yml/badge.svg)](https://github.com/omimibot/unpackguard/actions/workflows/ci.yml) |
 
-## Activity & Contributions
-
-<!-- STATS:START -->
-| Metric | Value |
-|---|---|
-| Original public projects | 2 |
-| Language breakdown (own repos) | Rust (62%), Python (38%) |
-| Published packages | [`reproof`](https://crates.io/crates/reproof) (crates.io) |
-| Upstream pull requests | 2 (2 open) |
-| Snapshot updated | 2026-12-14 UTC |
-<!-- STATS:END -->
-
-### Recent Public Activity
+## Recent Public Activity
 
 <!-- ACTIVITY:START -->
 - **Commit** [omimibot/reproof@0a4aa60](https://github.com/omimibot/reproof/commit/0a4aa608759577aa9599607ec81f4e28236a4026) — Add live crates.io and docs.rs badges and install instructions (2026-12-14)
@@ -50,8 +55,3 @@ I build small, deterministic security and static-analysis tools — usually with
 - **Commit** [omimibot/unpackguard@4c980a2](https://github.com/omimibot/unpackguard/commit/4c980a24d013f5967a3f3116589e7976a8a5f041) — Avoid macOS arm64 runner starvation in CI matrix (2026-12-13)
 - **Upstream PR (open)** [agronholm/anyio#1547](https://github.com/agronholm/anyio/pull/1547) — Add `session` parameter to `TLSStream.wrap()` for TLS session resumption (2026-12-13)
 <!-- ACTIVITY:END -->
-
----
-
-- **Email:** `mikumaster@zxymiku.top`
-- **Crates:** [crates.io/crates/reproof](https://crates.io/crates/reproof)

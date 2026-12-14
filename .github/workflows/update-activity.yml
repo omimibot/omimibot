@@ -1,4 +1,4 @@
-name: Update Profile Activity
+name: Update Profile Stats and Activity
 
 on:
   schedule:
@@ -16,19 +16,19 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Refresh README stats and activity
+      - name: Refresh stats SVG cards and README activity
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_PROFILE_USER: ${{ github.repository_owner }}
         run: python3 scripts/update_readme.py
-      - name: Commit updated README if changed
+      - name: Commit updated assets and README if changed
         run: |
-          if git diff --quiet README.md; then
-            echo "No changes to README.md"
+          if git diff --quiet README.md assets/; then
+            echo "No changes to README.md or assets/"
             exit 0
           fi
           git config user.name "omimibot"
           git config user.email "mikumaster@zxymiku.top"
-          git add README.md
-          git commit -m "chore: refresh profile activity summary"
+          git add README.md assets/
+          git commit -m "chore: refresh profile stats cards and activity"
           git push
