@@ -49,6 +49,7 @@ I build small, deterministic security and static-analysis tools — usually with
 ## Recent Public Activity
 
 <!-- ACTIVITY:START -->
+- **Upstream PR (open)** [inotify-tools/inotify-tools#268](https://github.com/inotify-tools/inotify-tools/pull/268) — inotifywait: add --oneshot --exists and --type options (2026-12-16)
 - **Commit** [omimibot/unpackguard@3f89d7e](https://github.com/omimibot/unpackguard/commit/3f89d7ea03fdc3b6373a177dd5b584533dac11ff) — Enforce 100% coverage gate on Linux where POSIX dir_fd/FIFO exist (2026-12-16)
 - **Commit** [omimibot/reproof@1b62f06](https://github.com/omimibot/reproof/commit/1b62f0616a5507c6a4f6ee491ed8346fe70fec5b) — Release reproof v0.2.0: {,n}, verbose mode, bytes patterns, and concatenation (2026-12-16)
 - **Release** [omimibot/reproof `v0.1.0`](https://github.com/omimibot/reproof/releases/tag/v0.1.0) (2026-12-14)
