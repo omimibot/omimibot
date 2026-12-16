@@ -49,9 +49,9 @@ I build small, deterministic security and static-analysis tools — usually with
 ## Recent Public Activity
 
 <!-- ACTIVITY:START -->
-- **Commit** [omimibot/reproof@0a4aa60](https://github.com/omimibot/reproof/commit/0a4aa608759577aa9599607ec81f4e28236a4026) — Add live crates.io and docs.rs badges and install instructions (2026-12-14)
+- **Commit** [omimibot/unpackguard@3f89d7e](https://github.com/omimibot/unpackguard/commit/3f89d7ea03fdc3b6373a177dd5b584533dac11ff) — Enforce 100% coverage gate on Linux where POSIX dir_fd/FIFO exist (2026-12-16)
+- **Commit** [omimibot/reproof@1b62f06](https://github.com/omimibot/reproof/commit/1b62f0616a5507c6a4f6ee491ed8346fe70fec5b) — Release reproof v0.2.0: {,n}, verbose mode, bytes patterns, and concatenation (2026-12-16)
 - **Release** [omimibot/reproof `v0.1.0`](https://github.com/omimibot/reproof/releases/tag/v0.1.0) (2026-12-14)
 - **Upstream PR (open)** [pypa/build#1333](https://github.com/pypa/build/pull/1333) — Fix sdist symlink-chain extraction bypass (#1265) (2026-12-14)
-- **Commit** [omimibot/unpackguard@4c980a2](https://github.com/omimibot/unpackguard/commit/4c980a24d013f5967a3f3116589e7976a8a5f041) — Avoid macOS arm64 runner starvation in CI matrix (2026-12-13)
 - **Upstream PR (open)** [agronholm/anyio#1547](https://github.com/agronholm/anyio/pull/1547) — Add `session` parameter to `TLSStream.wrap()` for TLS session resumption (2026-12-13)
 <!-- ACTIVITY:END -->
