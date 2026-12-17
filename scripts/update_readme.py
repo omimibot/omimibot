@@ -346,8 +346,12 @@ def format_activity(own_repos: list[dict], pr_items: list[dict]) -> str:
         number = pr.get("number")
         title = pr.get("title", "").strip()
         html_url = pr.get("html_url", "")
-        state = pr.get("state", "open")
-        ts = str(pr.get("updated_at", ""))
+        pr_meta = pr.get("pull_request") if isinstance(pr.get("pull_request"), dict) else {}
+        if pr_meta.get("merged_at"):
+            state = "merged"
+        else:
+            state = pr.get("state", "open")
+        ts = str(pr_meta.get("merged_at") or pr.get("updated_at") or "")
         entries.append(
             (ts, f"- **Upstream PR ({state})** [{repo_name}#{number}]({html_url}) — {title} ({ts[:10]})")
         )

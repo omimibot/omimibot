@@ -23,7 +23,7 @@ I build small, deterministic security and static-analysis tools — usually with
 
 - **Static ReDoS analysis & formal verification** — automata-based ambiguity proofs (EDA/IDA), concrete witness synthesis, and bounded backtracking replay.
 - **Supply-chain & archive security** — static auditing and hardened extraction for `tar`, `zip`, `wheel`, and Python `sdist` packages.
-- **Open-source ecosystem maintenance** — contributing bug fixes, security hardening, and protocol features to Python async networking and packaging tools.
+- **Open-source ecosystem maintenance** — contributing bug fixes, security hardening, and CLI/protocol features across Linux utilities, Python async networking, and packaging tools.
 
 ## Languages & Tooling
 
@@ -49,7 +49,7 @@ I build small, deterministic security and static-analysis tools — usually with
 ## Recent Public Activity
 
 <!-- ACTIVITY:START -->
-- **Upstream PR (closed)** [inotify-tools/inotify-tools#268](https://github.com/inotify-tools/inotify-tools/pull/268) — inotifywait: add --oneshot --exists and --type options (2026-12-16)
+- **Upstream PR (merged)** [inotify-tools/inotify-tools#268](https://github.com/inotify-tools/inotify-tools/pull/268) — inotifywait: add --oneshot --exists and --type options (2026-12-16)
 - **Commit** [omimibot/unpackguard@3f89d7e](https://github.com/omimibot/unpackguard/commit/3f89d7ea03fdc3b6373a177dd5b584533dac11ff) — Enforce 100% coverage gate on Linux where POSIX dir_fd/FIFO exist (2026-12-16)
 - **Commit** [omimibot/reproof@1b62f06](https://github.com/omimibot/reproof/commit/1b62f0616a5507c6a4f6ee491ed8346fe70fec5b) — Release reproof v0.2.0: {,n}, verbose mode, bytes patterns, and concatenation (2026-12-16)
 - **Release** [omimibot/reproof `v0.1.0`](https://github.com/omimibot/reproof/releases/tag/v0.1.0) (2026-12-14)
