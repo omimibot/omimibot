@@ -54,12 +54,12 @@ I build small, deterministic security and static-analysis tools — usually with
 ## Recent Public Activity
 
 <!-- ACTIVITY:START -->
-- **Release** [omimibot/ignoreproof `v0.1.0`](https://github.com/omimibot/ignoreproof/releases/tag/v0.1.0) (2026-12-17)
+- **Upstream PR (open)** [inotify-tools/inotify-tools#269](https://github.com/inotify-tools/inotify-tools/pull/269) — ci, man: add Rust 1.63 MSRV job and document mount caveat for --exists (2026-12-17)
 - **Upstream PR (open)** [mostlygeek/llama-swap#1496](https://github.com/mostlygeek/llama-swap/pull/1496) — llama-swap: start preload only after old server shuts down on reload (2026-12-17)
+- **Release** [omimibot/ignoreproof `v0.1.0`](https://github.com/omimibot/ignoreproof/releases/tag/v0.1.0) (2026-12-17)
 - **Commit** [omimibot/ignoreproof@8d5ac30](https://github.com/omimibot/ignoreproof/commit/8d5ac30e6e66f24fcff9718e03fbfd376169a33b) — Normalize LF line endings via .gitattributes for cross-platform gofmt (2026-12-17)
 - **Release** [omimibot/reproof `v0.3.0`](https://github.com/omimibot/reproof/releases/tag/v0.3.0) (2026-12-17)
 - **Release** [omimibot/unpackguard `v0.3.0`](https://github.com/omimibot/unpackguard/releases/tag/v0.3.0) (2026-12-17)
 - **Commit** [omimibot/reproof@54498c8](https://github.com/omimibot/reproof/commit/54498c88a813f8ccb9bd044695c4cc295c5cdacb) — Release reproof v0.3.0: PHP and C# scanning plus inline reproof:ignore suppressions (2026-12-17)
 - **Commit** [omimibot/unpackguard@1ec4893](https://github.com/omimibot/unpackguard/commit/1ec489398e1b5f154e177c3c6501291f2012e576) — Release unpackguard v0.3.0: .unpackguard.toml policy config and --ignore-rule (2026-12-17)
-- **Upstream PR (merged)** [inotify-tools/inotify-tools#268](https://github.com/inotify-tools/inotify-tools/pull/268) — inotifywait: add --oneshot --exists and --type options (2026-12-16)
 <!-- ACTIVITY:END -->
