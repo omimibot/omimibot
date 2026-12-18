@@ -54,12 +54,12 @@ I build small, deterministic security and static-analysis tools — usually with
 ## Recent Public Activity
 
 <!-- ACTIVITY:START -->
-- **Upstream PR (open)** [inotify-tools/inotify-tools#269](https://github.com/inotify-tools/inotify-tools/pull/269) — ci, man: add Rust 1.63 MSRV job and document mount caveat for --exists (2026-12-17)
-- **Upstream PR (open)** [mostlygeek/llama-swap#1496](https://github.com/mostlygeek/llama-swap/pull/1496) — llama-swap: start preload only after old server shuts down on reload (2026-12-17)
-- **Release** [omimibot/ignoreproof `v0.1.0`](https://github.com/omimibot/ignoreproof/releases/tag/v0.1.0) (2026-12-17)
-- **Commit** [omimibot/ignoreproof@8d5ac30](https://github.com/omimibot/ignoreproof/commit/8d5ac30e6e66f24fcff9718e03fbfd376169a33b) — Normalize LF line endings via .gitattributes for cross-platform gofmt (2026-12-17)
-- **Release** [omimibot/reproof `v0.3.0`](https://github.com/omimibot/reproof/releases/tag/v0.3.0) (2026-12-17)
-- **Release** [omimibot/unpackguard `v0.3.0`](https://github.com/omimibot/unpackguard/releases/tag/v0.3.0) (2026-12-17)
-- **Commit** [omimibot/reproof@54498c8](https://github.com/omimibot/reproof/commit/54498c88a813f8ccb9bd044695c4cc295c5cdacb) — Release reproof v0.3.0: PHP and C# scanning plus inline reproof:ignore suppressions (2026-12-17)
-- **Commit** [omimibot/unpackguard@1ec4893](https://github.com/omimibot/unpackguard/commit/1ec489398e1b5f154e177c3c6501291f2012e576) — Release unpackguard v0.3.0: .unpackguard.toml policy config and --ignore-rule (2026-12-17)
+- **Commit** [omimibot/toolbench@278f5a2](https://github.com/omimibot/toolbench/commit/278f5a20584606651e41bef8d16ab10671e0eae6) — feat(memory): add automatic memory cleanup workspace, scheduler, and CLI controls (2026-12-18)
+- **Commit** [omimibot/reproof@93509ea](https://github.com/omimibot/reproof/commit/93509ea50dda1e87e2b00d560418a7e555ec8ae0) — fix(html): normalize embedded template line endings across platforms (2026-12-17)
+- **Commit** [omimibot/unpackguard@5d2d656](https://github.com/omimibot/unpackguard/commit/5d2d6565cff2e15aa3c78404a33c0ed970424507) — fix(cli): annotate format choices tuple for strict mypy (2026-12-17)
+- **Release** [omimibot/unpackguard `v0.4.0`](https://github.com/omimibot/unpackguard/releases/tag/v0.4.0) (2026-12-17)
+- **Release** [omimibot/ctfkit `v0.1.0`](https://github.com/omimibot/ctfkit/releases/tag/v0.1.0) (2026-12-17)
+- **Release** [omimibot/siftlog `v0.3.0`](https://github.com/omimibot/siftlog/releases/tag/v0.3.0) (2026-12-17)
+- **Commit** [omimibot/ctfkit@c0f4ff6](https://github.com/omimibot/ctfkit/commit/c0f4ff6a268906673e0f9da8aa339a8254cdc671) — Initial release of ctfkit v0.1.0: zero-dependency CTF forensics, carving, decoding, strings, entropy, and hashing CLI (2026-12-17)
+- **Commit** [omimibot/siftlog@0db2adb](https://github.com/omimibot/siftlog/commit/0db2adb8931d5eb734408f0cd1dfaeb6efc08730) — Release siftlog v0.3.0: CTF log forensics, encoded flag hunter, attack IOC detector, and IP ranking (2026-12-17)
 <!-- ACTIVITY:END -->
