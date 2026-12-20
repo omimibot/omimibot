@@ -54,7 +54,7 @@ I build small, deterministic security and static-analysis tools — usually with
 ## Recent Public Activity
 
 <!-- ACTIVITY:START -->
-- **Commit** [omimibot/toolbench@f586a18](https://github.com/omimibot/toolbench/commit/f586a1858ef9243f7ee41b0003292fd407df2ef1) — chore(audit): harden server/safehttp/filesystem security, optimize hot paths, and add 84-route Playwright E2E suite (2026-12-19)
+- **Commit** [omimibot/toolbench@ce0ff01](https://github.com/omimibot/toolbench/commit/ce0ff017446a3e1d673dae9c5b69139123d57384) — fix(server): box large async route futures and reserve 8 MiB MSVC stack (2026-12-19)
 - **Commit** [omimibot/reproof@93509ea](https://github.com/omimibot/reproof/commit/93509ea50dda1e87e2b00d560418a7e555ec8ae0) — fix(html): normalize embedded template line endings across platforms (2026-12-17)
 - **Commit** [omimibot/unpackguard@5d2d656](https://github.com/omimibot/unpackguard/commit/5d2d6565cff2e15aa3c78404a33c0ed970424507) — fix(cli): annotate format choices tuple for strict mypy (2026-12-17)
 - **Release** [omimibot/unpackguard `v0.4.0`](https://github.com/omimibot/unpackguard/releases/tag/v0.4.0) (2026-12-17)
