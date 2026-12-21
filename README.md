@@ -54,6 +54,7 @@ I build small, deterministic security and static-analysis tools — usually with
 ## Recent Public Activity
 
 <!-- ACTIVITY:START -->
+- **Upstream PR (open)** [repowise-dev/repowise#7765](https://github.com/repowise-dev/repowise/pull/7765) — fix(web): show workspace root folder name instead of "." on workspace page (2026-12-21)
 - **Commit** [omimibot/toolbench@ce0ff01](https://github.com/omimibot/toolbench/commit/ce0ff017446a3e1d673dae9c5b69139123d57384) — fix(server): box large async route futures and reserve 8 MiB MSVC stack (2026-12-19)
 - **Commit** [omimibot/reproof@93509ea](https://github.com/omimibot/reproof/commit/93509ea50dda1e87e2b00d560418a7e555ec8ae0) — fix(html): normalize embedded template line endings across platforms (2026-12-17)
 - **Commit** [omimibot/unpackguard@5d2d656](https://github.com/omimibot/unpackguard/commit/5d2d6565cff2e15aa3c78404a33c0ed970424507) — fix(cli): annotate format choices tuple for strict mypy (2026-12-17)
@@ -61,5 +62,4 @@ I build small, deterministic security and static-analysis tools — usually with
 - **Release** [omimibot/ctfkit `v0.1.0`](https://github.com/omimibot/ctfkit/releases/tag/v0.1.0) (2026-12-17)
 - **Release** [omimibot/siftlog `v0.3.0`](https://github.com/omimibot/siftlog/releases/tag/v0.3.0) (2026-12-17)
 - **Commit** [omimibot/ctfkit@c0f4ff6](https://github.com/omimibot/ctfkit/commit/c0f4ff6a268906673e0f9da8aa339a8254cdc671) — Initial release of ctfkit v0.1.0: zero-dependency CTF forensics, carving, decoding, strings, entropy, and hashing CLI (2026-12-17)
-- **Commit** [omimibot/siftlog@0db2adb](https://github.com/omimibot/siftlog/commit/0db2adb8931d5eb734408f0cd1dfaeb6efc08730) — Release siftlog v0.3.0: CTF log forensics, encoded flag hunter, attack IOC detector, and IP ranking (2026-12-17)
 <!-- ACTIVITY:END -->
