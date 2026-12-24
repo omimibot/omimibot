@@ -54,12 +54,12 @@ I build small, deterministic security and static-analysis tools — usually with
 ## Recent Public Activity
 
 <!-- ACTIVITY:START -->
-- **Upstream PR (open)** [Canner/WrenAI#2962](https://github.com/Canner/WrenAI/pull/2962) — fix(core): preserve window function IGNORE/RESPECT NULLS in transform_sql (2026-12-22)
-- **Upstream PR (open)** [repowise-dev/repowise#7820](https://github.com/repowise-dev/repowise/pull/7820) — fix(mcp): read stored file is_test flags instead of re-classifying by path (2026-12-21)
-- **Upstream PR (open)** [repowise-dev/repowise#7765](https://github.com/repowise-dev/repowise/pull/7765) — fix(web): show workspace root folder name instead of "." on workspace page (2026-12-21)
-- **Commit** [omimibot/toolbench@ce0ff01](https://github.com/omimibot/toolbench/commit/ce0ff017446a3e1d673dae9c5b69139123d57384) — fix(server): box large async route futures and reserve 8 MiB MSVC stack (2026-12-19)
-- **Commit** [omimibot/reproof@93509ea](https://github.com/omimibot/reproof/commit/93509ea50dda1e87e2b00d560418a7e555ec8ae0) — fix(html): normalize embedded template line endings across platforms (2026-12-17)
-- **Commit** [omimibot/unpackguard@5d2d656](https://github.com/omimibot/unpackguard/commit/5d2d6565cff2e15aa3c78404a33c0ed970424507) — fix(cli): annotate format choices tuple for strict mypy (2026-12-17)
-- **Release** [omimibot/unpackguard `v0.4.0`](https://github.com/omimibot/unpackguard/releases/tag/v0.4.0) (2026-12-17)
-- **Release** [omimibot/ctfkit `v0.1.0`](https://github.com/omimibot/ctfkit/releases/tag/v0.1.0) (2026-12-17)
+- **Upstream PR (open)** [LedFx/LedFx#3159](https://github.com/LedFx/LedFx/pull/3159) — fix(sendspin): drop leftover samples when timestamps jump (2026-12-24)
+- **Upstream PR (open)** [TauCetiProject/TauCeti#68350](https://github.com/TauCetiProject/TauCeti/pull/68350) — feat(Combinatorics/Enumerative): prove separator bijection and count for compositions (2026-12-24)
+- **Upstream PR (open)** [TauCetiProject/TauCeti#67635](https://github.com/TauCetiProject/TauCeti/pull/67635) — feat(Combinatorics/Enumerative): prove Nat.stirlingSecond_add_two_left (2026-12-24)
+- **Upstream PR (open)** [repowise-dev/repowise#7820](https://github.com/repowise-dev/repowise/pull/7820) — fix(mcp): read stored file is_test flags instead of re-classifying by path (2026-12-24)
+- **Commit** [omimibot/unpackguard@01e2763](https://github.com/omimibot/unpackguard/commit/01e276399cf0dc13784720105947e0e75a791c6f) — chore(ci): streamline core Linux/Windows CI and drop macOS targets (2026-12-24)
+- **Commit** [omimibot/waitkit@7981fbb](https://github.com/omimibot/waitkit/commit/7981fbbfb0329eb4b2d533f59256cccfef007e87) — chore(ci): streamline core Linux/Windows CI and drop macOS targets (2026-12-24)
+- **Commit** [omimibot/dupsweep@394c55f](https://github.com/omimibot/dupsweep/commit/394c55f611ef5f7d9b17ee7bab5028c9c3eae5e4) — chore(ci): streamline core Linux/Windows CI and drop macOS targets (2026-12-24)
+- **Commit** [omimibot/ctfkit@b65d4c6](https://github.com/omimibot/ctfkit/commit/b65d4c6a0670c169577bb23b8eefd6aeafea248a) — chore(ci): streamline core Linux/Windows CI and drop macOS targets (2026-12-24)
 <!-- ACTIVITY:END -->
