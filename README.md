@@ -54,12 +54,12 @@ I build small, deterministic security and static-analysis tools — usually with
 ## Recent Public Activity
 
 <!-- ACTIVITY:START -->
-- **Upstream PR (open)** [LedFx/LedFx#3159](https://github.com/LedFx/LedFx/pull/3159) — fix(sendspin): drop leftover samples when timestamps jump (2026-12-24)
+- **Upstream PR (closed)** [TauCetiProject/TauCeti#67635](https://github.com/TauCetiProject/TauCeti/pull/67635) — [Merged by Bors] - feat(Combinatorics/Enumerative): prove Nat.stirlingSecond_add_two_left (2026-12-25)
+- **Upstream PR (merged)** [repowise-dev/repowise#7820](https://github.com/repowise-dev/repowise/pull/7820) — fix(mcp): read stored file is_test flags instead of re-classifying by path (2026-12-25)
 - **Upstream PR (open)** [TauCetiProject/TauCeti#68350](https://github.com/TauCetiProject/TauCeti/pull/68350) — feat(Combinatorics/Enumerative): prove separator bijection and count for compositions (2026-12-24)
-- **Upstream PR (open)** [TauCetiProject/TauCeti#67635](https://github.com/TauCetiProject/TauCeti/pull/67635) — feat(Combinatorics/Enumerative): prove Nat.stirlingSecond_add_two_left (2026-12-24)
-- **Upstream PR (open)** [repowise-dev/repowise#7820](https://github.com/repowise-dev/repowise/pull/7820) — fix(mcp): read stored file is_test flags instead of re-classifying by path (2026-12-24)
+- **Commit** [omimibot/toolbench@7376ae8](https://github.com/omimibot/toolbench/commit/7376ae8d3ca7bbaf385bfca9f795decc4d8b4595) — feat(cli,memory): add --json/--clean-link/--inspect-pdf CLI modes, harden memory cleaner, and expand HTTP/CLI E2E suite (2026-12-24)
+- **Upstream PR (merged)** [LedFx/LedFx#3159](https://github.com/LedFx/LedFx/pull/3159) — fix(sendspin): drop leftover samples when timestamps jump (2026-12-24)
 - **Commit** [omimibot/unpackguard@01e2763](https://github.com/omimibot/unpackguard/commit/01e276399cf0dc13784720105947e0e75a791c6f) — chore(ci): streamline core Linux/Windows CI and drop macOS targets (2026-12-24)
 - **Commit** [omimibot/waitkit@7981fbb](https://github.com/omimibot/waitkit/commit/7981fbbfb0329eb4b2d533f59256cccfef007e87) — chore(ci): streamline core Linux/Windows CI and drop macOS targets (2026-12-24)
 - **Commit** [omimibot/dupsweep@394c55f](https://github.com/omimibot/dupsweep/commit/394c55f611ef5f7d9b17ee7bab5028c9c3eae5e4) — chore(ci): streamline core Linux/Windows CI and drop macOS targets (2026-12-24)
-- **Commit** [omimibot/ctfkit@b65d4c6](https://github.com/omimibot/ctfkit/commit/b65d4c6a0670c169577bb23b8eefd6aeafea248a) — chore(ci): streamline core Linux/Windows CI and drop macOS targets (2026-12-24)
 <!-- ACTIVITY:END -->
