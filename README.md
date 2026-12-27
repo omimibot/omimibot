@@ -54,12 +54,12 @@ I build small, deterministic security and static-analysis tools — usually with
 ## Recent Public Activity
 
 <!-- ACTIVITY:START -->
-- **Upstream PR (open)** [TauCetiProject/TauCeti#71006](https://github.com/TauCetiProject/TauCeti/pull/71006) — feat(Probability/MarkovChain): compare finite-group random walks by words (2026-12-26)
+- **Upstream PR (open)** [TauCetiProject/TauCeti#71515](https://github.com/TauCetiProject/TauCeti/pull/71515) — feat(Combinatorics/Enumerative/CdIndex): prove Bayer–Billera dimension theorem (2026-12-27)
+- **Upstream PR (open)** [TauCetiProject/TauCeti#71506](https://github.com/TauCetiProject/TauCeti/pull/71506) — feat(Probability/MarkovChain): regenerative variance via Poisson equation and vanishing criterion (2026-12-27)
+- **Upstream PR (open)** [TauCetiProject/TauCeti#71480](https://github.com/TauCetiProject/TauCeti/pull/71480) — feat(Probability/Approximation/Poisson): prove Poisson approximation for the birthday problem (2026-12-27)
+- **Upstream PR (open)** [TauCetiProject/TauCeti#71467](https://github.com/TauCetiProject/TauCeti/pull/71467) — feat(Analysis/NeuralNetwork/ModernHopfield): prove one-step retrieval and stored-pattern contraction (2026-12-27)
+- **Upstream PR (open)** [TauCetiProject/TauCeti#71494](https://github.com/TauCetiProject/TauCeti/pull/71494) — feat(Probability/MarkovChain): integrable harmonic functions are constant (2026-12-27)
 - **Commit** [omimibot/toolbench@024cc57](https://github.com/omimibot/toolbench/commit/024cc57481fa3dce5a2c1cf0e5133dc9a796985e) — feat(crypto,ui): harden JWT/X.509/Protobuf/cURL tools and add persistent EN/中文 MD3 UI toggle (2026-12-26)
-- **Upstream PR (open)** [TauCetiProject/TauCeti#68350](https://github.com/TauCetiProject/TauCeti/pull/68350) — feat(Combinatorics/Enumerative): prove separator bijection and count for compositions (2026-12-26)
-- **Upstream PR (closed)** [TauCetiProject/TauCeti#67635](https://github.com/TauCetiProject/TauCeti/pull/67635) — [Merged by Bors] - feat(Combinatorics/Enumerative): prove Nat.stirlingSecond_add_two_left (2026-12-25)
-- **Upstream PR (merged)** [repowise-dev/repowise#7820](https://github.com/repowise-dev/repowise/pull/7820) — fix(mcp): read stored file is_test flags instead of re-classifying by path (2026-12-25)
-- **Upstream PR (merged)** [LedFx/LedFx#3159](https://github.com/LedFx/LedFx/pull/3159) — fix(sendspin): drop leftover samples when timestamps jump (2026-12-24)
 - **Commit** [omimibot/unpackguard@01e2763](https://github.com/omimibot/unpackguard/commit/01e276399cf0dc13784720105947e0e75a791c6f) — chore(ci): streamline core Linux/Windows CI and drop macOS targets (2026-12-24)
 - **Commit** [omimibot/waitkit@7981fbb](https://github.com/omimibot/waitkit/commit/7981fbbfb0329eb4b2d533f59256cccfef007e87) — chore(ci): streamline core Linux/Windows CI and drop macOS targets (2026-12-24)
 <!-- ACTIVITY:END -->
