@@ -54,9 +54,9 @@ I build small, deterministic security and static-analysis tools — usually with
 ## Recent Public Activity
 
 <!-- ACTIVITY:START -->
+- **Upstream PR (open)** [TauCetiProject/TauCeti#71506](https://github.com/TauCetiProject/TauCeti/pull/71506) — feat(Probability/MarkovChain): characterize vanishing regenerative variance (2026-12-29)
 - **Upstream PR (open)** [TauCetiProject/TauCeti#71467](https://github.com/TauCetiProject/TauCeti/pull/71467) — feat(Analysis/NeuralNetwork/ModernHopfield): prove one-step retrieval and stored-pattern contraction (2026-12-28)
 - **Upstream PR (open)** [TauCetiProject/TauCeti#71480](https://github.com/TauCetiProject/TauCeti/pull/71480) — feat(Probability/Approximation/Poisson): prove Poisson approximation for the birthday problem (2026-12-28)
-- **Upstream PR (open)** [TauCetiProject/TauCeti#71506](https://github.com/TauCetiProject/TauCeti/pull/71506) — feat(Probability/MarkovChain): characterize vanishing regenerative variance (2026-12-28)
 - **Upstream PR (open)** [TauCetiProject/TauCeti#71461](https://github.com/TauCetiProject/TauCeti/pull/71461) — feat(Analysis/NeuralNetwork/ModernHopfield): prove global convergence of iterates (2026-12-28)
 - **Upstream PR (merged)** [repowise-dev/repowise#7765](https://github.com/repowise-dev/repowise/pull/7765) — fix(web): show workspace root folder name instead of "." on workspace page (2026-12-28)
 - **Commit** [omimibot/toolbench@024cc57](https://github.com/omimibot/toolbench/commit/024cc57481fa3dce5a2c1cf0e5133dc9a796985e) — feat(crypto,ui): harden JWT/X.509/Protobuf/cURL tools and add persistent EN/中文 MD3 UI toggle (2026-12-26)
