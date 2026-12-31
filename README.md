@@ -54,11 +54,11 @@ I build small, deterministic security and static-analysis tools — usually with
 ## Recent Public Activity
 
 <!-- ACTIVITY:START -->
-- **Upstream PR (open)** [TauCetiProject/TauCeti#71506](https://github.com/TauCetiProject/TauCeti/pull/71506) — feat(Probability/MarkovChain): characterize vanishing regenerative variance (2026-12-29)
-- **Upstream PR (open)** [TauCetiProject/TauCeti#71467](https://github.com/TauCetiProject/TauCeti/pull/71467) — feat(Analysis/NeuralNetwork/ModernHopfield): prove one-step retrieval and stored-pattern contraction (2026-12-28)
-- **Upstream PR (open)** [TauCetiProject/TauCeti#71480](https://github.com/TauCetiProject/TauCeti/pull/71480) — feat(Probability/Approximation/Poisson): prove Poisson approximation for the birthday problem (2026-12-28)
-- **Upstream PR (open)** [TauCetiProject/TauCeti#71461](https://github.com/TauCetiProject/TauCeti/pull/71461) — feat(Analysis/NeuralNetwork/ModernHopfield): prove global convergence of iterates (2026-12-28)
-- **Upstream PR (merged)** [repowise-dev/repowise#7765](https://github.com/repowise-dev/repowise/pull/7765) — fix(web): show workspace root folder name instead of "." on workspace page (2026-12-28)
+- **Upstream PR (open)** [TauCetiProject/TauCeti#76815](https://github.com/TauCetiProject/TauCeti/pull/76815) — feat(SU2): Casimir operators and matrix elements in Euler angles (2026-12-31)
+- **Upstream PR (open)** [TauCetiProject/TauCeti#76805](https://github.com/TauCetiProject/TauCeti/pull/76805) — feat(InteriorPoint): damped Newton two-phase convergence and centering bound (2026-12-31)
+- **Upstream PR (open)** [TauCetiProject/TauCeti#76797](https://github.com/TauCetiProject/TauCeti/pull/76797) — feat(SpectralSteepestDescent): matrix polar-factor and five-step Muon descent (2026-12-31)
+- **Upstream PR (open)** [TauCetiProject/TauCeti#76784](https://github.com/TauCetiProject/TauCeti/pull/76784) — feat(Polar): prove the Fan-Hoffman nearest-isometry theorem (2026-12-31)
+- **Upstream PR (open)** [TauCetiProject/TauCeti#76779](https://github.com/TauCetiProject/TauCeti/pull/76779) — feat(RiskMeasure): AVaR dual representation and finite-set risk measures (2026-12-31)
 - **Commit** [omimibot/toolbench@024cc57](https://github.com/omimibot/toolbench/commit/024cc57481fa3dce5a2c1cf0e5133dc9a796985e) — feat(crypto,ui): harden JWT/X.509/Protobuf/cURL tools and add persistent EN/中文 MD3 UI toggle (2026-12-26)
 - **Commit** [omimibot/unpackguard@01e2763](https://github.com/omimibot/unpackguard/commit/01e276399cf0dc13784720105947e0e75a791c6f) — chore(ci): streamline core Linux/Windows CI and drop macOS targets (2026-12-24)
 - **Commit** [omimibot/waitkit@7981fbb](https://github.com/omimibot/waitkit/commit/7981fbbfb0329eb4b2d533f59256cccfef007e87) — chore(ci): streamline core Linux/Windows CI and drop macOS targets (2026-12-24)
