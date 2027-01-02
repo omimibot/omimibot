@@ -54,7 +54,7 @@ I build small, deterministic security and static-analysis tools — usually with
 ## Recent Public Activity
 
 <!-- ACTIVITY:START -->
-- **Upstream PR (open)** [TauCetiProject/TauCeti#71461](https://github.com/TauCetiProject/TauCeti/pull/71461) — feat(Analysis/NeuralNetwork/ModernHopfield): prove global convergence of iterates (2027-01-01)
+- **Upstream PR (closed)** [TauCetiProject/TauCeti#71461](https://github.com/TauCetiProject/TauCeti/pull/71461) — [Merged by Bors] - feat(Analysis/NeuralNetwork/ModernHopfield): prove global convergence of iterates (2027-01-01)
 - **Upstream PR (open)** [TauCetiProject/TauCeti#76815](https://github.com/TauCetiProject/TauCeti/pull/76815) — feat(SU2): Casimir operators and matrix elements in Euler angles (2027-01-01)
 - **Upstream PR (open)** [TauCetiProject/TauCeti#76805](https://github.com/TauCetiProject/TauCeti/pull/76805) — feat(InteriorPoint): damped Newton two-phase convergence and centering bound (2027-01-01)
 - **Upstream PR (open)** [TauCetiProject/TauCeti#76797](https://github.com/TauCetiProject/TauCeti/pull/76797) — feat(SpectralSteepestDescent): matrix polar-factor and five-step Muon descent (2027-01-01)
